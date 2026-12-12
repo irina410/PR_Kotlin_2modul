@@ -42,7 +42,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             PR_Kotlin_2modulTheme {
-
+                WaterTracker()
             }
         }
     }

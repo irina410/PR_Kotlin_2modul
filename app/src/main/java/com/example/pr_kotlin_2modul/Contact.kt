@@ -3,6 +3,7 @@ package com.example.pr_kotlin_2modul
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -76,7 +77,7 @@ fun ContactColumn(contact: Contact, modifier: Modifier = Modifier) {
     }
 }
 
-@Preview(name = "portrait", showSystemUi = true)
+@Preview(name = "portrait", widthDp = 400, heightDp = 600, showBackground = true)
 @Composable
 fun ContactColumnPreview() {
     PR_Kotlin_2modulTheme {
@@ -111,7 +112,7 @@ fun ContactList(contacts: List<Contact>, modifier: Modifier = Modifier) {
     }
 }
 
-@Preview(name = "portrait", showSystemUi = true)
+@Preview(name = "portrait", widthDp = 400, heightDp = 600, showBackground = true)
 @Composable
 fun ListPreview() {
     PR_Kotlin_2modulTheme {
@@ -142,13 +143,15 @@ fun ContactRow(contact: Contact, modifier: Modifier = Modifier) {
     }
 }
 
-@Preview(name = "portrait", showSystemUi = true)
+@Preview(name = "portrait", widthDp = 400, heightDp = 600, showBackground = true)
 @Composable
 fun ContactRowPreview() {
     PR_Kotlin_2modulTheme {
-        ContactRow(
-            contact = sampleContacts[0],
-            modifier = Modifier.padding(8.dp)
-        )
+        Box(Modifier.fillMaxSize()) {
+            ContactRow(
+                contact = sampleContacts[0],
+                modifier = Modifier.padding(8.dp)
+            )
+        }
     }
 }
